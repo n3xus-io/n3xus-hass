@@ -1,0 +1,14 @@
+# Lokales und Zugangsdaten gehören nicht in dieses öffentliche Repository
+.env*
+*.key
+*.pem
+secrets.yaml
+.storage/
+*.db
+*.log
+
+__pycache__/
+.venv/
+.DS_Store
+.idea/
+.vscode/
