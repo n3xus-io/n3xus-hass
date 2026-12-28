@@ -17,7 +17,7 @@ async def _add_theme(hass: HomeAssistant) -> str:
         DOMAIN, context={"source": "user"}
     )
     assert result["type"] is FlowResultType.MENU
-    assert result["menu_options"] == ["theme"]
+    assert result["menu_options"] == ["theme", "insights"]
     result = await hass.config_entries.flow.async_configure(
         result["flow_id"], {"next_step_id": "theme"}
     )
@@ -58,6 +58,25 @@ async def test_add_disable_enable_remove(hass: HomeAssistant, config_dir: Path) 
 async def test_only_once(hass: HomeAssistant, config_dir: Path) -> None:
     """Ein eingerichteter Teil wird nicht nochmals angeboten."""
     await _add_theme(hass)
+    result = await hass.config_entries.flow.async_init(
+        DOMAIN, context={"source": "user"}
+    )
+    assert result["menu_options"] == ["insights"]
+
+    # Home Insights ohne Recorder: der Eintrag meldet den Fehler, das Theme läuft weiter
+    result = await hass.config_entries.flow.async_configure(
+        result["flow_id"], {"next_step_id": "insights"}
+    )
+    for data in ({"persons": ["person.anna"]}, {}, {}, {}, {}, {}):
+        result = await hass.config_entries.flow.async_configure(
+            result["flow_id"], data
+        )
+    assert result["type"] is FlowResultType.CREATE_ENTRY
+    await hass.async_block_till_done()
+    assert result["result"].state is ConfigEntryState.SETUP_ERROR
+    assert "Recorder" in result["result"].reason
+    assert async_get_theme_names(hass) == ["n3xus"]
+
     result = await hass.config_entries.flow.async_init(
         DOMAIN, context={"source": "user"}
     )

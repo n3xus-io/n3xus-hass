@@ -9,15 +9,212 @@
         "title": "Add a part",
         "description": "Each part becomes its own entry. You can disable or delete it on its own later.",
         "menu_options": {
-          "theme": "Theme in the n3xus design"
+          "theme": "Theme in the n3xus design",
+          "insights": "Home Insights: figures and summaries of everyday life"
+        }
+      },
+      "insights": {
+        "title": "People and home",
+        "data": {
+          "persons": "People",
+          "activity": "Motion sensors",
+          "doors": "Door contacts",
+          "locks": "Locks"
+        },
+        "data_description": {
+          "persons": "Time at home, departures and returns, places, commute and home-empty time.",
+          "activity": "Motion, occupancy or presence: first and last activity, night rest and daily profile.",
+          "doors": "Door openings per day and doors left open.",
+          "locks": "Time unlocked and unlocked while nobody is home."
+        },
+        "description": "Choose the sources Home Insights uses. All fields are optional and can be changed later under Configure."
+      },
+      "insights_lights": {
+        "title": "Lights",
+        "data": {
+          "lights": "Lights",
+          "bedtime_light": "Bedtime light"
+        },
+        "data_description": {
+          "lights": "Light hours and lights on while nobody is home.",
+          "bedtime_light": "The last time this light is turned off in the evening counts as bedtime. Without it the last motion is used."
+        }
+      },
+      "insights_devices": {
+        "title": "Devices and events",
+        "data": {
+          "usage": "Used devices",
+          "events": "Events"
+        },
+        "data_description": {
+          "usage": "TV, speakers, vacuum, fan, standing desk, toothbrush … any state other than off/idle/paused counts as use.",
+          "events": "Buttons, scenes, scripts: counts how often they fire."
+        }
+      },
+      "insights_values": {
+        "title": "Measurements and counters",
+        "data": {
+          "measurements": "Measurements (daily mean)",
+          "daily_values": "Daily values (last value)",
+          "counters": "Counters"
+        },
+        "data_description": {
+          "measurements": "Continuously changing values such as temperature or humidity. Reloaded once a day.",
+          "daily_values": "Values fixed once per day, e.g. steps, sleep duration, sleep score, resting heart rate, weight.",
+          "counters": "Increasing meter readings, e.g. odometer, energy, e-bike distance: gives the daily increase."
+        }
+      },
+      "insights_settings": {
+        "title": "Analysis",
+        "data": {
+          "days": "Period",
+          "day_start_hour": "Start of day",
+          "update_minutes": "Update interval",
+          "sidebar_dashboard": "Dashboard in the sidebar"
+        },
+        "data_description": {
+          "days": "How many days back to analyse. The recorder must keep that long (purge_keep_days).",
+          "day_start_hour": "Motion before this hour still counts as night.",
+          "update_minutes": "How often to recalculate.",
+          "sidebar_dashboard": "Adds a personal «Insights» dashboard with texts and charts to the sidebar."
+        }
+      },
+      "insights_assign": {
+        "title": "Assign devices",
+        "description": "Assign devices to people, e.g. a Garmin watch, a toothbrush or a standing desk. Their values then appear in the personal summary and the person's view.\n\n{summary}\n\nPick a person to edit their assignment, or leave the field empty to save.",
+        "data": {
+          "assign_person": "Person"
+        },
+        "data_description": {
+          "assign_person": "Leave empty and submit to finish."
+        }
+      },
+      "insights_assign_person": {
+        "title": "Devices of {person}",
+        "description": "All entities of these devices belong to {person}.",
+        "data": {
+          "devices": "Devices",
+          "entities": "Single entities",
+          "auto": "Detect values automatically"
+        },
+        "data_description": {
+          "devices": "e.g. the Garmin watch, the scale, the toothbrush.",
+          "entities": "Single sensors that are always analysed, even without a device.",
+          "auto": "Automatically analyses steps, sleep duration and score, bedtime and wake time, resting heart rate, stress, body battery, HRV, weight and similar from the devices, plus devices such as a standing desk, fan or media player."
         }
       }
+    },
+    "error": {
+      "no_sources": "Select at least one source."
+    }
+  },
+  "options": {
+    "step": {
+      "insights": {
+        "title": "People and home",
+        "data": {
+          "persons": "People",
+          "activity": "Motion sensors",
+          "doors": "Door contacts",
+          "locks": "Locks"
+        },
+        "data_description": {
+          "persons": "Time at home, departures and returns, places, commute and home-empty time.",
+          "activity": "Motion, occupancy or presence: first and last activity, night rest and daily profile.",
+          "doors": "Door openings per day and doors left open.",
+          "locks": "Time unlocked and unlocked while nobody is home."
+        },
+        "description": "Choose the sources Home Insights uses. All fields are optional and can be changed later under Configure."
+      },
+      "insights_lights": {
+        "title": "Lights",
+        "data": {
+          "lights": "Lights",
+          "bedtime_light": "Bedtime light"
+        },
+        "data_description": {
+          "lights": "Light hours and lights on while nobody is home.",
+          "bedtime_light": "The last time this light is turned off in the evening counts as bedtime. Without it the last motion is used."
+        }
+      },
+      "insights_devices": {
+        "title": "Devices and events",
+        "data": {
+          "usage": "Used devices",
+          "events": "Events"
+        },
+        "data_description": {
+          "usage": "TV, speakers, vacuum, fan, standing desk, toothbrush … any state other than off/idle/paused counts as use.",
+          "events": "Buttons, scenes, scripts: counts how often they fire."
+        }
+      },
+      "insights_values": {
+        "title": "Measurements and counters",
+        "data": {
+          "measurements": "Measurements (daily mean)",
+          "daily_values": "Daily values (last value)",
+          "counters": "Counters"
+        },
+        "data_description": {
+          "measurements": "Continuously changing values such as temperature or humidity. Reloaded once a day.",
+          "daily_values": "Values fixed once per day, e.g. steps, sleep duration, sleep score, resting heart rate, weight.",
+          "counters": "Increasing meter readings, e.g. odometer, energy, e-bike distance: gives the daily increase."
+        }
+      },
+      "insights_settings": {
+        "title": "Analysis",
+        "data": {
+          "days": "Period",
+          "day_start_hour": "Start of day",
+          "update_minutes": "Update interval",
+          "sidebar_dashboard": "Dashboard in the sidebar"
+        },
+        "data_description": {
+          "days": "How many days back to analyse. The recorder must keep that long (purge_keep_days).",
+          "day_start_hour": "Motion before this hour still counts as night.",
+          "update_minutes": "How often to recalculate.",
+          "sidebar_dashboard": "Adds a personal «Insights» dashboard with texts and charts to the sidebar."
+        }
+      },
+      "insights_assign": {
+        "title": "Assign devices",
+        "description": "Assign devices to people, e.g. a Garmin watch, a toothbrush or a standing desk. Their values then appear in the personal summary and the person's view.\n\n{summary}\n\nPick a person to edit their assignment, or leave the field empty to save.",
+        "data": {
+          "assign_person": "Person"
+        },
+        "data_description": {
+          "assign_person": "Leave empty and submit to finish."
+        }
+      },
+      "insights_assign_person": {
+        "title": "Devices of {person}",
+        "description": "All entities of these devices belong to {person}.",
+        "data": {
+          "devices": "Devices",
+          "entities": "Single entities",
+          "auto": "Detect values automatically"
+        },
+        "data_description": {
+          "devices": "e.g. the Garmin watch, the scale, the toothbrush.",
+          "entities": "Single sensors that are always analysed, even without a device.",
+          "auto": "Automatically analyses steps, sleep duration and score, bedtime and wake time, resting heart rate, stress, body battery, HRV, weight and similar from the devices, plus devices such as a standing desk, fan or media player."
+        }
+      }
+    },
+    "error": {
+      "no_sources": "Select at least one source."
     }
   },
   "issues": {
     "theme_not_included": {
       "title": "The themes folder is not included",
       "description": "Home Assistant does not load the n3xus theme. Add the line `themes: !include_dir_merge_named themes` below `frontend:` in `configuration.yaml` and restart Home Assistant."
+    }
+  },
+  "services": {
+    "insights_refresh": {
+      "name": "Recalculate",
+      "description": "Reloads the history and recalculates all figures now."
     }
   }
 }

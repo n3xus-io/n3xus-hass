@@ -9,15 +9,212 @@
         "title": "Teil hinzufügen",
         "description": "Jeder Teil wird ein eigener Eintrag. Du kannst ihn später einzeln deaktivieren oder löschen.",
         "menu_options": {
-          "theme": "Theme im n3xus-Design"
+          "theme": "Theme im n3xus-Design",
+          "insights": "Home Insights: Kennzahlen und Rückblicke zum Alltag"
+        }
+      },
+      "insights": {
+        "title": "Personen und Haus",
+        "data": {
+          "persons": "Personen",
+          "activity": "Bewegungsmelder",
+          "doors": "Türkontakte",
+          "locks": "Schlösser"
+        },
+        "data_description": {
+          "persons": "Für Zeit zuhause, Aufbruch und Heimkehr, Orte, Pendelweg und «Wohnung leer».",
+          "activity": "Bewegung, Belegung oder Präsenz: für erste und letzte Aktivität, Nachtruhe und Tagesprofil.",
+          "doors": "Für Türöffnungen pro Tag und Türen, die lange offen stehen.",
+          "locks": "Für Zeit unverriegelt und «unverriegelt bei leerer Wohnung»."
+        },
+        "description": "Wähle die Quellen, aus denen Home Insights Kennzahlen berechnet. Alle Felder sind optional; du kannst sie später unter «Konfigurieren» ändern."
+      },
+      "insights_lights": {
+        "title": "Licht",
+        "data": {
+          "lights": "Lichter",
+          "bedtime_light": "Licht für die Bettzeit"
+        },
+        "data_description": {
+          "lights": "Für Lichtstunden und Licht bei leerer Wohnung.",
+          "bedtime_light": "Das letzte Ausschalten dieses Lichts am Abend gilt als Bettzeit. Ohne Auswahl wird die letzte Bewegung verwendet."
+        }
+      },
+      "insights_devices": {
+        "title": "Geräte und Ereignisse",
+        "data": {
+          "usage": "Genutzte Geräte",
+          "events": "Ereignisse"
+        },
+        "data_description": {
+          "usage": "TV, Lautsprecher, Saugroboter, Ventilator, Stehtisch, Zahnbürste … Jeder Zustand ausser aus/leerlauf/pausiert zählt als Nutzung.",
+          "events": "Tasten, Szenen, Skripte: zählt, wie oft sie ausgelöst werden."
+        }
+      },
+      "insights_values": {
+        "title": "Messwerte und Zähler",
+        "data": {
+          "measurements": "Messwerte (Tagesmittel)",
+          "daily_values": "Tageswerte (letzter Wert)",
+          "counters": "Zähler"
+        },
+        "data_description": {
+          "measurements": "Werte, die sich laufend ändern, z. B. Temperatur, Luftfeuchtigkeit. Werden einmal pro Tag neu geladen.",
+          "daily_values": "Werte, die einmal täglich feststehen, z. B. Schritte, Schlafdauer, Schlafscore, Ruhepuls, Gewicht.",
+          "counters": "Steigende Zählerstände, z. B. Kilometerstand, Energie, E-Bike-Distanz: ergibt den Zuwachs pro Tag."
+        }
+      },
+      "insights_settings": {
+        "title": "Auswertung",
+        "data": {
+          "days": "Zeitraum",
+          "day_start_hour": "Tagesbeginn",
+          "update_minutes": "Aktualisierung",
+          "sidebar_dashboard": "Dashboard in der Seitenleiste"
+        },
+        "data_description": {
+          "days": "Wie viele Tage zurück ausgewertet werden. Der Recorder muss so lange speichern (purge_keep_days).",
+          "day_start_hour": "Bewegung vor dieser Uhrzeit zählt noch zur Nacht.",
+          "update_minutes": "Wie oft neu gerechnet wird.",
+          "sidebar_dashboard": "Zeigt ein persönliches Dashboard «Insights» mit Texten und Diagrammen in der Seitenleiste."
+        }
+      },
+      "insights_assign": {
+        "title": "Geräte zuordnen",
+        "description": "Ordne Personen ihre Geräte zu, zum Beispiel eine Garmin-Uhr, eine Zahnbürste oder einen Stehtisch. Ihre Werte erscheinen dann im persönlichen Rückblick und in der Ansicht der Person.\n\n{summary}\n\nWähle eine Person, um ihre Zuordnung zu bearbeiten, oder lass das Feld leer, um zu speichern.",
+        "data": {
+          "assign_person": "Person"
+        },
+        "data_description": {
+          "assign_person": "Leer lassen und absenden, um die Einrichtung abzuschliessen."
+        }
+      },
+      "insights_assign_person": {
+        "title": "Geräte von {person}",
+        "description": "Alle Entitäten dieser Geräte gehören zu {person}.",
+        "data": {
+          "devices": "Geräte",
+          "entities": "Einzelne Entitäten",
+          "auto": "Werte automatisch erkennen"
+        },
+        "data_description": {
+          "devices": "z. B. die Garmin-Uhr, die Waage, die Zahnbürste.",
+          "entities": "Einzelne Sensoren, die immer ausgewertet werden, auch ohne Gerät.",
+          "auto": "Wertet aus den Geräten automatisch Schritte, Schlafdauer und -score, Ein- und Aufwachzeit, Ruhepuls, Stress, Body Battery, HRV, Gewicht und Ähnliches aus, sowie Geräte wie Stehtisch, Ventilator oder Mediaplayer."
         }
       }
+    },
+    "error": {
+      "no_sources": "Wähle mindestens eine Quelle aus."
+    }
+  },
+  "options": {
+    "step": {
+      "insights": {
+        "title": "Personen und Haus",
+        "data": {
+          "persons": "Personen",
+          "activity": "Bewegungsmelder",
+          "doors": "Türkontakte",
+          "locks": "Schlösser"
+        },
+        "data_description": {
+          "persons": "Für Zeit zuhause, Aufbruch und Heimkehr, Orte, Pendelweg und «Wohnung leer».",
+          "activity": "Bewegung, Belegung oder Präsenz: für erste und letzte Aktivität, Nachtruhe und Tagesprofil.",
+          "doors": "Für Türöffnungen pro Tag und Türen, die lange offen stehen.",
+          "locks": "Für Zeit unverriegelt und «unverriegelt bei leerer Wohnung»."
+        },
+        "description": "Wähle die Quellen, aus denen Home Insights Kennzahlen berechnet. Alle Felder sind optional; du kannst sie später unter «Konfigurieren» ändern."
+      },
+      "insights_lights": {
+        "title": "Licht",
+        "data": {
+          "lights": "Lichter",
+          "bedtime_light": "Licht für die Bettzeit"
+        },
+        "data_description": {
+          "lights": "Für Lichtstunden und Licht bei leerer Wohnung.",
+          "bedtime_light": "Das letzte Ausschalten dieses Lichts am Abend gilt als Bettzeit. Ohne Auswahl wird die letzte Bewegung verwendet."
+        }
+      },
+      "insights_devices": {
+        "title": "Geräte und Ereignisse",
+        "data": {
+          "usage": "Genutzte Geräte",
+          "events": "Ereignisse"
+        },
+        "data_description": {
+          "usage": "TV, Lautsprecher, Saugroboter, Ventilator, Stehtisch, Zahnbürste … Jeder Zustand ausser aus/leerlauf/pausiert zählt als Nutzung.",
+          "events": "Tasten, Szenen, Skripte: zählt, wie oft sie ausgelöst werden."
+        }
+      },
+      "insights_values": {
+        "title": "Messwerte und Zähler",
+        "data": {
+          "measurements": "Messwerte (Tagesmittel)",
+          "daily_values": "Tageswerte (letzter Wert)",
+          "counters": "Zähler"
+        },
+        "data_description": {
+          "measurements": "Werte, die sich laufend ändern, z. B. Temperatur, Luftfeuchtigkeit. Werden einmal pro Tag neu geladen.",
+          "daily_values": "Werte, die einmal täglich feststehen, z. B. Schritte, Schlafdauer, Schlafscore, Ruhepuls, Gewicht.",
+          "counters": "Steigende Zählerstände, z. B. Kilometerstand, Energie, E-Bike-Distanz: ergibt den Zuwachs pro Tag."
+        }
+      },
+      "insights_settings": {
+        "title": "Auswertung",
+        "data": {
+          "days": "Zeitraum",
+          "day_start_hour": "Tagesbeginn",
+          "update_minutes": "Aktualisierung",
+          "sidebar_dashboard": "Dashboard in der Seitenleiste"
+        },
+        "data_description": {
+          "days": "Wie viele Tage zurück ausgewertet werden. Der Recorder muss so lange speichern (purge_keep_days).",
+          "day_start_hour": "Bewegung vor dieser Uhrzeit zählt noch zur Nacht.",
+          "update_minutes": "Wie oft neu gerechnet wird.",
+          "sidebar_dashboard": "Zeigt ein persönliches Dashboard «Insights» mit Texten und Diagrammen in der Seitenleiste."
+        }
+      },
+      "insights_assign": {
+        "title": "Geräte zuordnen",
+        "description": "Ordne Personen ihre Geräte zu, zum Beispiel eine Garmin-Uhr, eine Zahnbürste oder einen Stehtisch. Ihre Werte erscheinen dann im persönlichen Rückblick und in der Ansicht der Person.\n\n{summary}\n\nWähle eine Person, um ihre Zuordnung zu bearbeiten, oder lass das Feld leer, um zu speichern.",
+        "data": {
+          "assign_person": "Person"
+        },
+        "data_description": {
+          "assign_person": "Leer lassen und absenden, um die Einrichtung abzuschliessen."
+        }
+      },
+      "insights_assign_person": {
+        "title": "Geräte von {person}",
+        "description": "Alle Entitäten dieser Geräte gehören zu {person}.",
+        "data": {
+          "devices": "Geräte",
+          "entities": "Einzelne Entitäten",
+          "auto": "Werte automatisch erkennen"
+        },
+        "data_description": {
+          "devices": "z. B. die Garmin-Uhr, die Waage, die Zahnbürste.",
+          "entities": "Einzelne Sensoren, die immer ausgewertet werden, auch ohne Gerät.",
+          "auto": "Wertet aus den Geräten automatisch Schritte, Schlafdauer und -score, Ein- und Aufwachzeit, Ruhepuls, Stress, Body Battery, HRV, Gewicht und Ähnliches aus, sowie Geräte wie Stehtisch, Ventilator oder Mediaplayer."
+        }
+      }
+    },
+    "error": {
+      "no_sources": "Wähle mindestens eine Quelle aus."
     }
   },
   "issues": {
     "theme_not_included": {
       "title": "Der Ordner für Themes ist nicht eingebunden",
       "description": "Home Assistant lädt das n3xus-Theme nicht. Trage in der `configuration.yaml` unter `frontend:` die Zeile `themes: !include_dir_merge_named themes` ein und starte Home Assistant neu."
+    }
+  },
+  "services": {
+    "insights_refresh": {
+      "name": "Neu berechnen",
+      "description": "Lädt den Verlauf neu und berechnet alle Kennzahlen sofort."
     }
   }
 }

@@ -1,6 +1,7 @@
 {
   "domain": "n3xus",
   "name": "n3xus",
+  "after_dependencies": ["http", "lovelace", "recorder"],
   "codeowners": ["@n3xus-io"],
   "config_flow": true,
   "dependencies": ["frontend"],
@@ -8,5 +9,5 @@
   "integration_type": "service",
   "iot_class": "calculated",
   "issue_tracker": "https://github.com/n3xus-io/n3xus-hass/issues",
-  "version": "0.1.0"
+  "version": "0.2.0"
 }

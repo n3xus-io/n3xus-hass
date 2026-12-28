@@ -5,6 +5,7 @@ Eine Integration für alles, was es von und für n3xus in [Home Assistant](https
 | Teil | Was er bringt |
 |---|---|
 | Theme | Das n3xus-Design, hell und dunkel |
+| Home Insights | Kennzahlen, Rückblicke in ganzen Sätzen und ein Dashboard zum Alltag zuhause |
 
 ![Dashboard im hellen Modus](images/hell.png)
 
@@ -32,6 +33,14 @@ frontend:
 ```
 
 Fehlt das, erscheint ein Hinweis unter **Einstellungen > Reparaturen**. Ausgewählt wird das Theme **n3xus** im eigenen Benutzerprofil. Beim Deaktivieren oder Löschen des Teils wird die Datei wieder entfernt. Lösche darum den Eintrag, bevor du die Integration im Marketplace entfernst.
+
+### Home Insights
+
+Home Insights wertet den Verlauf im Recorder lokal aus: Aufstehen und Bettzeit, Zeit zuhause, Orte, Gerätenutzung, Licht, Türen, Schlaf und Schritte. Daraus entstehen Sensoren, ein kurzer Rückblick pro Person und das Dashboard **Insights** in der Seitenleiste. Die Bilder zeigen erfundene Daten.
+
+![Übersicht von Home Insights](images/home-insights-zuhause.jpg)
+
+Einrichtung, alle Kennzahlen und die Karten stehen in [`docs/home-insights.md`](docs/home-insights.md).
 
 ## Entwicklung
 

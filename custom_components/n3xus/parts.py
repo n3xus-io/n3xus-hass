@@ -15,11 +15,12 @@ from types import ModuleType
 
 from homeassistant.config_entries import ConfigEntry
 
-from . import theme
+from . import insights, theme
+from .insights import flow as insights_flow
 from .theme import flow as theme_flow
 
-PARTS: dict[str, ModuleType] = {"theme": theme}
-FLOWS: dict[str, ModuleType] = {"theme": theme_flow}
+PARTS: dict[str, ModuleType] = {"theme": theme, "insights": insights}
+FLOWS: dict[str, ModuleType] = {"theme": theme_flow, "insights": insights_flow}
 
 
 def part_of(entry: ConfigEntry) -> ModuleType:
