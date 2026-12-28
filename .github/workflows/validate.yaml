@@ -8,7 +8,8 @@ on:
     - cron: "0 4 * * 1"
   workflow_dispatch:
 
-permissions: {}
+permissions:
+  contents: read
 
 jobs:
   marketplace:
@@ -17,5 +18,27 @@ jobs:
     steps:
       - uses: hacs/action@main
         with:
-          category: theme
+          category: integration
           comment: "false"
+
+  hassfest:
+    name: Home-Assistant-Vorgaben
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: home-assistant/actions/hassfest@master
+
+  tests:
+    name: Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - run: pip install --quiet -r tests/requirements.txt
+      - run: python -m pytest -q

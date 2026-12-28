@@ -1,0 +1,23 @@
+{
+  "config": {
+    "abort": {
+      "all_parts_configured": "Alle Teile von n3xus sind schon eingerichtet.",
+      "already_configured": "Dieser Teil ist schon eingerichtet."
+    },
+    "step": {
+      "user": {
+        "title": "Teil hinzufügen",
+        "description": "Jeder Teil wird ein eigener Eintrag. Du kannst ihn später einzeln deaktivieren oder löschen.",
+        "menu_options": {
+          "theme": "Theme im n3xus-Design"
+        }
+      }
+    }
+  },
+  "issues": {
+    "theme_not_included": {
+      "title": "Der Ordner für Themes ist nicht eingebunden",
+      "description": "Home Assistant lädt das n3xus-Theme nicht. Trage in der `configuration.yaml` unter `frontend:` die Zeile `themes: !include_dir_merge_named themes` ein und starte Home Assistant neu."
+    }
+  }
+}
