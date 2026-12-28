@@ -40,8 +40,9 @@ Ein Teil ist ein Unterordner von `custom_components/n3xus/`. Was er mitbringen m
 Die Tests starten ein echtes Home Assistant und brauchen Python 3.14:
 
 ```sh
-pip install -r tests/requirements.txt
-python -m pytest
+python -m venv .venv
+.venv/bin/pip install -r tests/requirements.txt
+.venv/bin/python -m pytest
 ```
 
 Dieses Repository ist öffentlich. Zugangsdaten, interne Adressen, Hostnamen, Entitäten und Screenshots aus echten Installationen gehören nicht hinein.
