@@ -19,6 +19,8 @@ jobs:
       - uses: hacs/action@main
         with:
           category: integration
+          # Bewusst ohne Lizenz, alle Rechte bleiben beim Inhaber
+          ignore: license
           comment: "false"
 
   hassfest:
